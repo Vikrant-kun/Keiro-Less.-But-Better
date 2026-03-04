@@ -1,0 +1,68 @@
+/* =========================================
+   Keiro — Global Styles
+   Tailwind CSS v4 with custom theme tokens
+   ========================================= */
+
+@import "tailwindcss";
+
+@theme {
+  /* Color palette */
+  --color-white: #FFFFFF;
+  --color-off-white: #F5F0EB;
+  --color-black: #1A1A1A;
+  --color-sage: #8A9E85;
+  --color-sage-light: #a8bba4;
+  --color-sage-dark: #6b7d67;
+
+  /* Typography */
+  --font-display: 'Cormorant Garamond', Georgia, serif;
+  --font-body: 'Inter', system-ui, sans-serif;
+
+  /* Custom easing */
+  --ease-smooth: cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+/* ---- Base Reset ---- */
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html {
+  cursor: none;
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #F5F0EB;
+  color: #1A1A1A;
+  font-family: 'Inter', system-ui, sans-serif;
+  font-weight: 300;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+}
+
+/* Hide default cursor for all interactive elements */
+a, button, [role="button"] {
+  cursor: none;
+}
+
+/* ---- Custom Scrollbar ---- */
+::-webkit-scrollbar {
+  width: 4px;
+}
+::-webkit-scrollbar-track {
+  background: #F5F0EB;
+}
+::-webkit-scrollbar-thumb {
+  background: #8A9E85;
+  border-radius: 2px;
+}
+
+/* ---- Selection ---- */
+::selection {
+  background-color: #8A9E85;
+  color: #ffffff;
+}
